@@ -1,0 +1,50 @@
+{"title": "出産準備リストの裏取り",
+ "question": "出産準備リスト改善案の医学・安全面の記述は原文で裏付けられるか",
+ "stopped": "1周目＋親の追加検索2回で区切り。残りの論点（note・神戸新聞の元記事、チャイルドシートの呼吸、帝王切開後の骨盤ベルト）は探したが原文が見つからなかった",
+ "claims": [
+  {"claim": "乳頭マッサージは張ったら中止／切迫・帝王切開予定は控える", "status": "根拠あり", "note": "3施設の資料がいずれも中止・控えると書いている",
+   "quotes": [
+    {"file": "tmd-nipple-care.txt", "line": 14, "end": 15, "text": "(切迫兆候の⽅や帝王切開ご予定の⽅は清潔保持と保湿 までとし、マッサージは控えて下さい。)"},
+    {"file": "wch-opho-nipple-care.txt", "line": 13, "text": "お腹が頻回に張る場合は中止してください。"},
+    {"file": "daiyukai-hospital-handbook.txt", "line": 86, "text": "(お腹が張る時はやめましょう)", "mark": "OCR"}]},
+  {"claim": "新生児のおむつ交換回数", "status": "根拠あり", "note": "病院資料は排尿6回以上を目安、民間記事は1日10〜15枚と書いている",
+   "quotes": [
+    {"file": "sendai-jrc-newborn-excretion.txt", "line": 3, "text": "◆1日のおしっこの回数(おむつ交換の回数)は6回以上を目安"},
+    {"file": "rakuten-2023-newborn-diaper.md", "line": 53, "text": "個人差はあるものの1日15～20回排泄します。そのため、1日に10～15枚程度のオムツが必要です。", "mark": "まとめ"}]},
+  {"claim": "乳児の安全な睡眠（掛け布団・スリーパー・温めすぎ）", "status": "根拠あり", "note": "こども家庭庁の「上に掛ける布団は使わない」に日本小児科学会が一律の禁止に慎重な見解を出している",
+   "quotes": [
+    {"file": "caa-2023-vol640-sleep-suffocation.md", "line": 15, "text": "掛布団は、子どもが払いのけられる軽いものを使用し、顔にかぶらないようにしましょう。"},
+    {"file": "caa-2023-vol640-sleep-suffocation.md", "line": 21, "text": "1歳になるまでは、寝かせる時は、あお向けに寝かせましょう。"},
+    {"file": "jpeds-statement-bedding.md", "line": 761, "text": "ベッド・イン・ベッドや乳児用スリーパー等も例示されうる。ただしこれらも含め、乳児の寝具における安全基準の確立が急務である。"},
+    {"file": "jmedj-cfa-safe-sleep.md", "line": 34, "text": "気温が29℃を超えると20℃の日と比較して、SIDSのリスクが2.78倍に上昇することが示されている"}]},
+  {"claim": "チャイルドシート（フラット型と呼吸）", "status": "一部のみ", "note": "乳児用の区分と正しい装着は公的資料にあるが、フラット型の呼吸面の優位を書いた原文は見つからなかった",
+   "quotes": [
+    {"file": "caa-caution082-childseat.md", "line": 24, "text": "チャイルドシートは「乳児用」、「幼児用」、「学童用」と3つの種類に分かれています。"},
+    {"file": "caa-caution082-childseat.md", "line": 28, "text": "シートベルト固定方式よりも誤使用の少ないとされるISO-FIX固定方式のチャイルドシートを使用し、後部座席にしっかりと取り付けましょう。"}]},
+  {"claim": "会陰ケア・産後便秘", "status": "根拠あり", "note": "帝王切開後の骨盤ベルトについての原文は見つからなかった",
+   "quotes": [
+    {"file": "msd-postpartum-care.md", "line": 216, "text": "シャワーボトルなどを用いて会陰に温水をかけることが助けになると感じる褥婦もいる。"},
+    {"file": "msd-postpartum-care.md", "line": 240, "text": "多くの褥婦で分娩後に便秘がみられ，特に帝王切開を受けた場合や疼痛緩和のためにオピオイドが必要な場合にその傾向が強い。"},
+    {"file": "kobeu-hospital-preparation.txt", "line": 81, "text": "また、腹帯は骨盤ベルトとは異なりますので、使用される方は持参をお勧めします。"}]},
+  {"claim": "搾乳母乳の保存・調乳の温度", "status": "根拠あり", "note": "保存期間は資料ごとに違う（下の食い違いを参照）",
+   "quotes": [
+    {"file": "kyoto-breastmilk-storage.md", "line": 83, "text": "冷蔵保存の場合は細菌の混入、温度に注意して、24時間以内に飲ませてください。"},
+    {"file": "mhlw-2007-who-pif-guideline.txt", "line": 528, "text": "PIFを70°C以上の温度の湯で調乳することで、リスクを大幅に減少させることができる。"}]},
+  {"claim": "病院支給品・買わなくてよかったもの", "status": "一部のみ", "note": "神戸大学病院は使い捨てショーツ・ナプキン・哺乳瓶を支給しストロー付きキャップは持参と書いている。note・神戸新聞の元記事は見つからず、楽天のアンケートで代えた",
+   "quotes": [
+    {"file": "kobeu-hospital-preparation.txt", "line": 30, "text": "ペットボトル用のストロー付きキャップ"},
+    {"file": "kobeu-hospital-preparation.txt", "line": 79, "text": "＊入院中にナプキンがなくなることもあるので、前もって自宅から生理用ナプキンの持参を"},
+    {"file": "rakuten-2023-baby-goods-unnecessary.md", "line": 51, "text": "1位は「新生児用くつ下・ミトン（手袋）」（26.9%）、2位は「おしり拭きウォーマー（23.0%）でした。", "mark": "まとめ"}]}
+ ],
+ "disagreements": [
+  {"topic": "搾乳した母乳の保存期間",
+   "quotes": [
+    {"file": "kyoto-breastmilk-storage.md", "line": 79, "text": "冷凍庫で3か月程度保存できます。", "who": "京都府"},
+    {"file": "osakaminami-breastmilk-storage.txt", "line": 26, "text": "新鮮母乳 冷蔵庫（4℃）        5日", "who": "大阪南医療センター"},
+    {"file": "osakaminami-breastmilk-storage.txt", "line": 28, "text": "冷凍母乳                6ヵ月", "who": "大阪南医療センター"}]},
+  {"topic": "掛け布団",
+   "quotes": [
+    {"file": "jmedj-cfa-safe-sleep.md", "line": 30, "text": "本パンフレットには新たに「上に掛ける布団は使わない」との記載が加わった。", "who": "こども家庭庁パンフ（日本医事新報の紹介）"},
+    {"file": "caa-2023-vol640-sleep-suffocation.md", "line": 15, "text": "掛布団は、子どもが払いのけられる軽いものを使用し", "who": "消費者庁"}]}
+ ],
+ "unreached": ["note の体験談記事（重り付きストロー・授乳ライト等）: 検索で見つからず", "神戸新聞「買わなくてよかったもの」記事: 見つからず", "CDC 母乳保存ページ: 403", "こども家庭庁パンフ本体: 鶴岡市の転載 PDF は OCR 不可", "チャイルドシートで新生児の呼吸を測った論文（PubMed 11533331）: 確認画面で取れず", "帝王切開後の骨盤ベルトの公的・医療資料: 見つからず"]}
