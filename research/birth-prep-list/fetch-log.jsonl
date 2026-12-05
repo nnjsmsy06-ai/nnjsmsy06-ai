@@ -1,0 +1,5 @@
+{"url": "https://www.cfa.go.jp/policies/boshihoken/sids", "name": "cfa-sids", "status": "FAIL", "at": "2026-12-05T11:36:05+00:00", "reason": "HTTPError: HTTP Error 404: Not Found"}
+{"url": "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_002/", "name": "caa-suffocation", "status": "OK", "at": "2026-12-05T11:36:07+00:00", "file": "caa-suffocation.md"}
+{"url": "https://www.cdc.gov/breastfeeding/php/guidelines-recommendations/safe-handling-of-breast-milk.html", "name": "cdc-2024-breast-milk-storage", "status": "FAIL", "at": "2026-12-05T11:36:13+00:00", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022", "name": "aap-2022-safe-sleep", "status": "FAIL", "at": "2026-12-05T11:36:13+00:00", "reason": "HTTPError: HTTP Error 403: Forbidden"}
+{"url": "https://www.mlit.go.jp/jidosha/anzen/02assess/childseat.html", "name": "mlit-childseat", "status": "FAIL", "at": "2026-12-05T11:36:14+00:00", "reason": "HTTPError: HTTP Error 404: Not Found"}
