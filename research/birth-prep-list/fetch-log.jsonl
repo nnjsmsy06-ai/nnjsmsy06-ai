@@ -3,3 +3,13 @@
 {"url": "https://www.cdc.gov/breastfeeding/php/guidelines-recommendations/safe-handling-of-breast-milk.html", "name": "cdc-2024-breast-milk-storage", "status": "FAIL", "at": "2026-12-05T11:36:13+00:00", "reason": "HTTPError: HTTP Error 403: Forbidden"}
 {"url": "https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022", "name": "aap-2022-safe-sleep", "status": "FAIL", "at": "2026-12-05T11:36:13+00:00", "reason": "HTTPError: HTTP Error 403: Forbidden"}
 {"url": "https://www.mlit.go.jp/jidosha/anzen/02assess/childseat.html", "name": "mlit-childseat", "status": "FAIL", "at": "2026-12-05T11:36:14+00:00", "reason": "HTTPError: HTTP Error 404: Not Found"}
+{"url": "https://www.daiyukai.or.jp/sanka/clinic/img/hand_book.pdf", "name": "daiyukai-hospital-handbook", "status": "FAIL", "at": "2026-12-05T11:36:51+00:00", "reason": "本文が短すぎる（34文字）。tesseract が無い"}
+{"url": "https://osakaminami.hosp.go.jp/section/121/001/files/007.pdf", "name": "osakaminami-hospital-admission", "status": "FAIL", "at": "2026-12-05T11:36:51+00:00", "reason": "本文が短すぎる（745文字）。tesseract が無い"}
+{"url": "https://www.med.kobe-u.ac.jp/obgyn/pdf/preparation.pdf", "name": "kobeu-hospital-preparation", "status": "OK", "at": "2026-12-05T11:36:54+00:00", "file": "kobeu-hospital-preparation.txt"}
+{"url": "https://www.nhs.uk/conditions/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/sore-nipples/", "name": "nhs-sore-nipples", "status": "OK", "at": "2026-12-05T11:36:56+00:00", "file": "nhs-sore-nipples.md"}
+{"url": "https://www.afpbb.com/articles/-/3631343", "name": "afpbb-baby-underwear-size", "status": "FAIL", "at": "2026-12-05T11:36:57+00:00", "reason": "HTTPError: HTTP Error 404: Not Found"}
+{"url": "https://event.rakuten.co.jp/family/story/article/2023/baby-goods-unnecessary/", "name": "rakuten-2023-baby-goods-unnecessary", "status": "OK", "at": "2026-12-05T11:36:58+00:00", "file": "rakuten-2023-baby-goods-unnecessary.md"}
+{"url": "https://www.ncchd.go.jp/hospital/pregnancy/bunben/img/guide_10.pdf", "name": "ncchd-episiotomy-guide", "status": "FAIL", "at": "2026-12-05T11:37:01+00:00", "reason": "本文が短すぎる（674文字）。tesseract が無い"}
+{"url": "https://www.daiyukai.or.jp/sanka/clinic/img/hand_book.pdf", "name": "daiyukai-hospital-handbook", "status": "OK", "at": "2026-12-05T11:37:35+00:00", "file": "daiyukai-hospital-handbook.txt"}
+{"url": "https://osakaminami.hosp.go.jp/section/121/001/files/007.pdf", "name": "osakaminami-hospital-admission", "status": "FAIL", "at": "2026-12-05T11:37:35+00:00", "reason": "本文が短すぎる（745文字）"}
+{"url": "https://www.ncchd.go.jp/hospital/pregnancy/bunben/img/guide_10.pdf", "name": "ncchd-episiotomy-guide", "status": "FAIL", "at": "2026-12-05T11:37:38+00:00", "reason": "本文が短すぎる（674文字）"}
