@@ -1,0 +1,422 @@
+{
+ "title": "小児・若年の卵巣奇形腫 再発時期",
+ "question": "小児・若年女性の良性卵巣腫瘍（特に成熟嚢胞性奇形腫）の術後再発までの期間・再発率・危険因子",
+ "stopped": "1周＋飽和の目安（10件中7件既知）で区切った",
+ "claims": [
+  {
+   "claim": "1. 媒体",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "2. Knaus 2023 の数字",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "3. Park 2022 と p=0.02",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "4. MCT限定の再発期間中央値",
+   "status": "一部のみ"
+  },
+  {
+   "claim": "5. 危険因子",
+   "status": "根拠あり"
+  },
+  {
+   "claim": "6. フォロー推奨",
+   "status": "一部のみ"
+  }
+ ],
+ "levels": {
+  "lv1": {
+   "summary": [
+    {
+     "text": "Knaus 2023 では、21歳以下の良性卵巣腫瘍426例のうち病理で確かめた再発は11例（2.6%）だった。",
+     "quotes": [
+      {
+       "file": "knaus-2023-recurrence-pediatric-benign.md",
+       "line": 55,
+       "text": "were 11 pathologically confirmed recurrences (2.6%) at a median follow-up of 12.8 months.",
+       "end": 56
+      }
+     ]
+    },
+    {
+     "text": "その再発の半数は術後12.8か月まで、75%は23.3か月までに起きていた。",
+     "quotes": [
+      {
+       "file": "knaus-2023-recurrence-pediatric-benign.md",
+       "line": 58,
+       "text": "For half of the patients, the pathologically confirmed recurrences occurred by 12.8 months, and for 75%, they occurred by 23.3 months.",
+       "end": 60
+      }
+     ]
+    },
+    {
+     "text": "2025年の中国の研究では、再発の84.6%が術後3年以内に起きていた。",
+     "quotes": [
+      {
+       "file": "jped-2025-pediatric-benign-surveillance.md",
+       "line": 21,
+       "text": "84.6% (11/13) of the recurrence cases developed within 3 years after surgery."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "成熟嚢胞性奇形腫（MCT・皮様嚢腫）",
+     "sentences": [
+      {
+       "text": "Harada 2013 は MCT 切除後の再発率を4.2%と報告した。",
+       "quotes": [
+        {
+         "file": "harada-2013-mct-recurrence-predictors.md",
+         "line": 22,
+         "text": "There were 16 recurrences within a mean follow-up period of 43.0 months, with a recurrence rate of 4.2%.",
+         "end": 23
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "いつ再発するか",
+     "sentences": [
+      {
+       "text": "2025年の研究では、初回再発までの期間は0.6〜5.3年、平均2.0年だった。",
+       "quotes": [
+        {
+         "file": "jped-2025-pediatric-benign-surveillance.md",
+         "line": 21,
+         "text": "The first recurrence interval of these 13 patients after surgery ranged from 0.6 to 5.3 years (mean 2.0 ± 1.4 years)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "誰が再発しやすいか",
+     "sentences": [
+      {
+       "text": "Harada 2013 では30歳未満が再発の予測因子だった。",
+       "quotes": [
+        {
+         "file": "harada-2013-mct-recurrence-predictors.md",
+         "line": 23,
+         "text": "Young age (<30 years old, Y) (hazard ratio (HR) 2.98;",
+         "end": 24
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Knaus 2023 で再発の75%が起きたのは術後何か月まで？",
+     "answer": [
+      {
+       "text": "23.3か月まで。",
+       "quotes": [
+        {
+         "file": "knaus-2023-recurrence-pediatric-benign.md",
+         "line": 58,
+         "text": "For half of the patients, the pathologically confirmed recurrences occurred by 12.8 months, and for 75%, they occurred by 23.3 months.",
+         "end": 60
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lv2": {
+   "summary": [
+    {
+     "text": "Park 2022 は10〜29歳の5年累積再発率を核出群11.2%、卵巣摘出群20.3%と報告した。",
+     "quotes": [
+      {
+       "file": "park-2022-mct-five-year-recurrence.md",
+       "line": 28,
+       "text": "with ovarian MCT was 11.2% in the cystectomy group and 20.3% in the oophorectomy group.",
+       "end": 29
+      }
+     ]
+    },
+    {
+     "text": "核出群の危険因子は腫瘍径の大きさ（HR 2.59）と両側性（HR 2.65）だった。",
+     "quotes": [
+      {
+       "file": "park-2022-mct-five-year-recurrence.md",
+       "line": 24,
+       "text": "Large tumor size (hazard ratio [HR] 2.59; 95% confidence interval [CI] 1.11-6.08) and bilaterality (HR 2.65; 95% CI 1.27-5.52)",
+       "end": 25
+      }
+     ]
+    },
+    {
+     "text": "Harada 2013 では若年・大きさ・両側性の3つがそろうと再発率21.0%、それ以外は3.4%だった。",
+     "quotes": [
+      {
+       "file": "harada-2013-mct-recurrence-predictors.md",
+       "line": 28,
+       "text": "21.0%, otherwise 3.4% (P<0.01)."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "累積再発率",
+     "sentences": [
+      {
+       "text": "Park 2022 は5年時点の累積で11.2%と示した。",
+       "quotes": [
+        {
+         "file": "park-2022-mct-five-year-recurrence.md",
+         "line": 28,
+         "text": "with ovarian MCT was 11.2% in the cystectomy group and 20.3% in the oophorectomy group.",
+         "end": 29
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "術式",
+     "sentences": [
+      {
+       "text": "Knaus 2023 では卵巣温存か摘出かで再発に差がなかった。",
+       "quotes": [
+        {
+         "file": "knaus-2023-recurrence-pediatric-benign.md",
+         "line": 60,
+         "text": "There were no differences in reoperation or recurrence on the basis of initial procedure (ovary-sparing surgery vs oophorectomy).",
+         "end": 61
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "組織型",
+     "sentences": [
+      {
+       "text": "Knaus 2023 では12か月時点の病理確認再発が粘液性嚢胞腺腫で高く、成熟奇形腫で低かった。",
+       "quotes": [
+        {
+         "file": "knaus-2023-recurrence-pediatric-benign.md",
+         "line": 56,
+         "text": "The pathologically confirmed recurrence was 10.5 per 100 person-months at 12 months (SE = 5.7) for mucinous cystadenomas and 0.4 months (SE = 0.4) for mature teratomas (P = .001).",
+         "end": 58
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Park 2022 の核出後の再発危険因子は？",
+     "answer": [
+      {
+       "text": "腫瘍径の大きさと両側性。",
+       "quotes": [
+        {
+         "file": "park-2022-mct-five-year-recurrence.md",
+         "line": 24,
+         "text": "Large tumor size (hazard ratio [HR] 2.59; 95% confidence interval [CI] 1.11-6.08) and bilaterality (HR 2.65; 95% CI 1.27-5.52)",
+         "end": 25
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "lv3": {
+   "summary": [
+    {
+     "text": "Knaus 2023 の12.8か月は、追跡期間の中央値としても同じ数字が抄録に出る。",
+     "quotes": [
+      {
+       "file": "knaus-2023-recurrence-pediatric-benign.md",
+       "line": 55,
+       "text": "were 11 pathologically confirmed recurrences (2.6%) at a median follow-up of 12.8 months.",
+       "end": 56
+      }
+     ]
+    },
+    {
+     "text": "2025年の論文は Knaus 2023 本文を、画像で再発疑いの75%が30.2か月までと引いている。",
+     "quotes": [
+      {
+       "file": "jped-2025-pediatric-benign-surveillance.md",
+       "line": 53,
+       "text": "In a multicenter retrospective study of 426 patients, 75% of those suspected of recurrence based on imaging developed recurrent lesions at 30.2 months [16]."
+      }
+     ]
+    },
+    {
+     "text": "同じ論文は Braungart らの成熟奇形腫177例で再発の77.8%（7/9）が2年以内と引いている。",
+     "quotes": [
+      {
+       "file": "jped-2025-pediatric-benign-surveillance.md",
+       "line": 53,
+       "text": "Braungart et al. [6] revealed that 77.8% (7/9) of recurrent cases developed recurrent lesions within 2 years in their study involving 177 mature teratomas."
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "term": "病理確認の再発と画像上の再発",
+     "sentences": [
+      {
+       "text": "Knaus 2023 の23.3か月は病理確認の再発の値である。",
+       "quotes": [
+        {
+         "file": "knaus-2023-recurrence-pediatric-benign.md",
+         "line": 58,
+         "text": "For half of the patients, the pathologically confirmed recurrences occurred by 12.8 months, and for 75%, they occurred by 23.3 months.",
+         "end": 60
+        }
+       ]
+      },
+      {
+       "text": "画像で疑われた再発では75%が30.2か月までとされる。",
+       "quotes": [
+        {
+         "file": "jped-2025-pediatric-benign-surveillance.md",
+         "line": 53,
+         "text": "In a multicenter retrospective study of 426 patients, 75% of those suspected of recurrence based on imaging developed recurrent lesions at 30.2 months [16]."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "answers": [
+    {
+     "claim": "p=0.02 の出典",
+     "sentences": [
+      {
+       "text": "『再発群の平均年齢が低い（p=0.02）』は Tokmak 2016 の抄録の文である。",
+       "quotes": [
+        {
+         "file": "tokmak-2016-mct-recurrence-factors.md",
+         "line": 21,
+         "text": "The mean age of patients with cyst recurrence was significantly lower than that of patients without recurrence (p = 0.02).",
+         "end": 23
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "年齢の扱いの食い違い",
+     "sentences": [
+      {
+       "text": "大熊ら2019では再発群の平均22.5歳が非再発群の33.5歳より若かった。",
+       "quotes": [
+        {
+         "file": "okuma-2019-jsgoe-recurrent-mct.md",
+         "line": 268,
+         "text": "Patients with recurrence (mean age 22.5 years [range 15–30 years]) were younger than those without recurrence (mean age 33.5 years [range 16–63 years])."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "claim": "フォローの食い違い",
+     "sentences": [
+      {
+       "text": "Knaus 2021 は定期画像に利益がなく症状時の画像を支持した。",
+       "quotes": [
+        {
+         "file": "knaus-2021-postop-surveillance.md",
+         "line": 72,
+         "text": "benefit from routine imaging, and supports symptomatic imaging postoperatively"
+        }
+       ]
+      },
+      {
+       "text": "2025年の研究は術後少なくとも3年の年1回画像を勧めた。",
+       "quotes": [
+        {
+         "file": "jped-2025-pediatric-benign-surveillance.md",
+         "line": 58,
+         "text": "Annual imaging follow-up for at least 3 years postoperative can detect most recurrence cases."
+        }
+       ]
+      },
+      {
+       "text": "Rogers らは術後12か月に超音波1回を提案した。",
+       "quotes": [
+        {
+         "file": "mdedge-rogers-dermoid-recur-11.md",
+         "line": 33,
+         "text": "propose that dermoid cysts treated with cystectomy should involve a single follow-up visit with an ultrasound 12 months postoperatively."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Knaus 2023 の12.8か月は何を表す？",
+     "answer": [
+      {
+       "text": "追跡期間の中央値。",
+       "quotes": [
+        {
+         "file": "knaus-2023-recurrence-pediatric-benign.md",
+         "line": 55,
+         "text": "were 11 pathologically confirmed recurrences (2.6%) at a median follow-up of 12.8 months.",
+         "end": 56
+        }
+       ]
+      },
+      {
+       "text": "病理確認の再発の半数が起きた時期。",
+       "quotes": [
+        {
+         "file": "knaus-2023-recurrence-pediatric-benign.md",
+         "line": 58,
+         "text": "For half of the patients, the pathologically confirmed recurrences occurred by 12.8 months, and for 75%, they occurred by 23.3 months.",
+         "end": 60
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "people_places": [
+  {
+   "text": "小児の良性卵巣腫瘍の多施設データは Knaus らのグループが J Pediatr Adolesc Gynecol に出している。",
+   "quotes": [
+    {
+     "file": "knaus-2023-recurrence-pediatric-benign.md",
+     "line": 55,
+     "text": "were 11 pathologically confirmed recurrences (2.6%) at a median follow-up of 12.8 months.",
+     "end": 56
+    }
+   ]
+  }
+ ],
+ "unresolved": [
+  "成熟奇形腫に限った再発期間の中央値を直接報告した原文",
+  "Knaus 2023 本文",
+  "Braungart 2022 と Kiely 2021 の系統的レビュー本文"
+ ]
+}

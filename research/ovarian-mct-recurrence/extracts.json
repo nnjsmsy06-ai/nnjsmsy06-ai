@@ -1,0 +1,228 @@
+{
+ "title": "小児・若年の卵巣奇形腫 再発時期",
+ "question": "小児・若年女性の良性卵巣腫瘍（特に成熟嚢胞性奇形腫）の術後再発までの期間・再発率・危険因子",
+ "stopped": "1周（前へ: Knaus 2023 の被引用）＋飽和の目安（検索役Bの挙げた10件中7件が既知）で区切った",
+ "claims": [
+  {
+   "claim": "Knaus 2023 の数字は原文どおりか",
+   "status": "根拠あり",
+   "note": "426例・11例2.6%・12.8か月・23.3か月はすべて抄録にある。ただし12.8か月は『追跡期間の中央値』としても同じ数字が出る。対象は良性腫瘍全体で奇形腫限定ではない",
+   "quotes": [
+    {
+     "file": "knaus-2023-recurrence-pediatric-benign.md",
+     "line": 55,
+     "text": "were 11 pathologically confirmed recurrences (2.6%) at a median follow-up of 12.8 months.",
+     "end": 56,
+     "ja": "病理で確認された再発は11例（2.6%）、追跡期間の中央値は12.8か月"
+    },
+    {
+     "file": "knaus-2023-recurrence-pediatric-benign.md",
+     "line": 58,
+     "text": "For half of the patients, the pathologically confirmed recurrences occurred by 12.8 months, and for 75%, they occurred by 23.3 months.",
+     "end": 60,
+     "ja": "病理確認の再発の半数は12.8か月まで、75%は23.3か月までに起きた"
+    },
+    {
+     "file": "knaus-2023-recurrence-pediatric-benign.md",
+     "line": 56,
+     "text": "The pathologically confirmed recurrence was 10.5 per 100 person-months at 12 months (SE = 5.7) for mucinous cystadenomas and 0.4 months (SE = 0.4) for mature teratomas (P = .001).",
+     "end": 58,
+     "ja": "12か月時点の病理確認再発は粘液性嚢胞腺腫で100人月あたり10.5、成熟奇形腫で0.4（原文の単位表記は『months』）"
+    },
+    {
+     "file": "knaus-2023-recurrence-pediatric-benign.md",
+     "line": 60,
+     "text": "There were no differences in reoperation or recurrence on the basis of initial procedure (ovary-sparing surgery vs oophorectomy).",
+     "end": 61,
+     "ja": "初回術式（卵巣温存か卵巣摘出か）で再手術・再発に差はなかった"
+    }
+   ]
+  },
+  {
+   "claim": "Park 2022 の数字と『p=0.02』の出典",
+   "status": "根拠あり",
+   "note": "5年累積11.2%は Park 2022。『再発群の平均年齢が低い p=0.02』は Park ではなく Tokmak 2016 の抄録の文",
+   "quotes": [
+    {
+     "file": "park-2022-mct-five-year-recurrence.md",
+     "line": 28,
+     "text": "with ovarian MCT was 11.2% in the cystectomy group and 20.3% in the oophorectomy group.",
+     "end": 29,
+     "ja": "5年累積再発率は核出群11.2%、卵巣摘出群20.3%"
+    },
+    {
+     "file": "park-2022-mct-five-year-recurrence.md",
+     "line": 24,
+     "text": "Large tumor size (hazard ratio [HR] 2.59; 95% confidence interval [CI] 1.11-6.08) and bilaterality (HR 2.65; 95% CI 1.27-5.52)",
+     "end": 25,
+     "ja": "腫瘍径が大きいこと（HR 2.59）と両側性（HR 2.65）"
+    },
+    {
+     "file": "tokmak-2016-mct-recurrence-factors.md",
+     "line": 21,
+     "text": "The mean age of patients with cyst recurrence was significantly lower than that of patients without recurrence (p = 0.02).",
+     "end": 23,
+     "ja": "再発群の平均年齢は非再発群より有意に低かった（p=0.02）"
+    }
+   ]
+  },
+  {
+   "claim": "成熟奇形腫の再発までの期間",
+   "status": "一部のみ",
+   "note": "中央値を直接書いた原文は見つからなかった。2025年の中国単施設研究は再発13例の期間（範囲・平均）と個別の表を載せている",
+   "quotes": [
+    {
+     "file": "jped-2025-pediatric-benign-surveillance.md",
+     "line": 21,
+     "text": "The first recurrence interval of these 13 patients after surgery ranged from 0.6 to 5.3 years (mean 2.0 ± 1.4 years).",
+     "ja": "再発13例の初回再発までの期間は0.6〜5.3年（平均2.0±1.4年）"
+    },
+    {
+     "file": "jped-2025-pediatric-benign-surveillance.md",
+     "line": 21,
+     "text": "84.6% (11/13) of the recurrence cases developed within 3 years after surgery.",
+     "ja": "再発の84.6%（11/13）が術後3年以内"
+    },
+    {
+     "file": "jped-2025-pediatric-benign-surveillance.md",
+     "line": 53,
+     "text": "In a multicenter retrospective study of 426 patients, 75% of those suspected of recurrence based on imaging developed recurrent lesions at 30.2 months [16].",
+     "ja": "426例の多施設研究では、画像で再発疑いの75%が30.2か月までに出現（Knaus 2023 本文の値を引用）"
+    },
+    {
+     "file": "jped-2025-pediatric-benign-surveillance.md",
+     "line": 53,
+     "text": "Braungart et al. [6] revealed that 77.8% (7/9) of recurrent cases developed recurrent lesions within 2 years in their study involving 177 mature teratomas.",
+     "ja": "Braungart らは成熟奇形腫177例で、再発の77.8%（7/9）が2年以内と報告"
+    }
+   ]
+  },
+  {
+   "claim": "危険因子",
+   "status": "根拠あり",
+   "note": "若年・大きさ・両側性。年齢が関連しないとした単施設研究もある",
+   "quotes": [
+    {
+     "file": "harada-2013-mct-recurrence-predictors.md",
+     "line": 22,
+     "text": "There were 16 recurrences within a mean follow-up period of 43.0 months, with a recurrence rate of 4.2%.",
+     "end": 23,
+     "ja": "平均追跡43.0か月で16例再発、再発率4.2%"
+    },
+    {
+     "file": "harada-2013-mct-recurrence-predictors.md",
+     "line": 23,
+     "text": "Young age (<30 years old, Y) (hazard ratio (HR) 2.98;",
+     "end": 24,
+     "ja": "30歳未満（HR 2.98）"
+    },
+    {
+     "file": "harada-2013-mct-recurrence-predictors.md",
+     "line": 28,
+     "text": "21.0%, otherwise 3.4% (P<0.01).",
+     "ja": "3因子すべてで21.0%、それ以外は3.4%"
+    },
+    {
+     "file": "okuma-2019-jsgoe-recurrent-mct.md",
+     "line": 268,
+     "text": "Recurrence of OMCT was observed in 7 of 81 patients (8.6 %)—three patients (3.7%) showed ipsilateral recurrence, and four patients (4.9 %) showed recurrence in the contralateral ovary.",
+     "ja": "81例中7例（8.6%）再発。同側3例（3.7%）、対側4例（4.9%）"
+    },
+    {
+     "file": "okuma-2019-jsgoe-recurrent-mct.md",
+     "line": 268,
+     "text": "Patients with recurrence (mean age 22.5 years [range 15–30 years]) were younger than those without recurrence (mean age 33.5 years [range 16–63 years]).",
+     "ja": "再発群の平均22.5歳は非再発群の33.5歳より若い"
+    }
+   ]
+  },
+  {
+   "claim": "術後フォロー",
+   "status": "一部のみ",
+   "note": "学会のガイドラインは見つからず、研究者の提案どうしで違う",
+   "quotes": [
+    {
+     "file": "mdedge-rogers-dermoid-recur-11.md",
+     "line": 33,
+     "text": "propose that dermoid cysts treated with cystectomy should involve a single follow-up visit with an ultrasound 12 months postoperatively.",
+     "ja": "核出後は術後12か月に超音波1回を提案"
+    },
+    {
+     "file": "knaus-2021-postop-surveillance.md",
+     "line": 72,
+     "text": "benefit from routine imaging, and supports symptomatic imaging postoperatively",
+     "ja": "定期画像に利益はなく、症状時の画像を支持"
+    },
+    {
+     "file": "jped-2025-pediatric-benign-surveillance.md",
+     "line": 58,
+     "text": "Annual imaging follow-up for at least 3 years postoperative can detect most recurrence cases.",
+     "ja": "術後少なくとも3年、年1回の画像で大半の再発を見つけられる"
+    }
+   ]
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "年齢は再発の危険因子か",
+   "quotes": [
+    {
+     "file": "harada-2013-mct-recurrence-predictors.md",
+     "line": 23,
+     "text": "Young age (<30 years old, Y) (hazard ratio (HR) 2.98;",
+     "end": 24,
+     "ja": "30歳未満（HR 2.98）",
+     "who": "Harada 2013"
+    },
+    {
+     "file": "tokmak-2016-mct-recurrence-factors.md",
+     "line": 21,
+     "text": "The mean age of patients with cyst recurrence was significantly lower than that of patients without recurrence (p = 0.02).",
+     "end": 23,
+     "ja": "再発群の平均年齢は非再発群より有意に低かった（p=0.02）",
+     "who": "Tokmak 2016"
+    },
+    {
+     "file": "blimantal-2022-dermoid-recurrence.md",
+     "line": 32,
+     "text": "diameter, diagnosis of torsion, intraoperative cyst spillage, estimated blood",
+     "ja": "（年齢、）径、捻転、術中漏出…は再発と関連しなかった",
+     "who": "Bliman-Tal 2022"
+    }
+   ]
+  },
+  {
+   "topic": "術後の画像フォロー",
+   "quotes": [
+    {
+     "file": "knaus-2021-postop-surveillance.md",
+     "line": 72,
+     "text": "benefit from routine imaging, and supports symptomatic imaging postoperatively",
+     "ja": "定期画像に利益はなく、症状時の画像を支持",
+     "who": "Knaus 2021"
+    },
+    {
+     "file": "jped-2025-pediatric-benign-surveillance.md",
+     "line": 58,
+     "text": "Annual imaging follow-up for at least 3 years postoperative can detect most recurrence cases.",
+     "ja": "術後少なくとも3年、年1回の画像で大半の再発を見つけられる",
+     "who": "2025 中国単施設"
+    },
+    {
+     "file": "mdedge-rogers-dermoid-recur-11.md",
+     "line": 33,
+     "text": "propose that dermoid cysts treated with cystectomy should involve a single follow-up visit with an ultrasound 12 months postoperatively.",
+     "ja": "核出後は術後12か月に超音波1回を提案",
+     "who": "Rogers（NASPAG 発表）"
+    }
+   ]
+  }
+ ],
+ "unreached": [
+  "Knaus 2023 本文（有料。画像再発疑い75%が30.2か月という値は2025年論文の引用でのみ確認）",
+  "Braungart 2022 系統的レビュー（PDF が短く取れず）",
+  "Kiely 2021 系統的レビュー（401）",
+  "森岡 2017（医学のあゆみ・有料）",
+  "Park 2022 本文（有料・PMC なし）"
+ ]
+}
