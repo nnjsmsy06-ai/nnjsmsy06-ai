@@ -14,3 +14,10 @@
 ## 区切り
 - 論点8個のうち5個に原文が付いた。3個は一部のみ（チャイルドシートの呼吸・骨盤ベルト・note/神戸新聞の元記事）。親の追加検索3回でも見つからず。飽和は数えていない。周の上限（4周）の前に区切った。
 - 起動した検索役2本はどちらも終了済み。
+
+## ユーザーの回答（「感覚と合った？」への答え・原文のまま）
+小児の良性腫瘍の再発までの期間中央値
+PubMedで確かめた小児の多施設研究（Knaus 2023, J Pediatr Adolesc Gynecol, DOI）が、いちばん直接の数字です。21歳以下の良性卵巣腫瘍426例で、病理で確認された再発は11例（2.6%）でした。そのうち半数が術後12.8か月までに、75%が23.3か月までに起きています。
+• 成熟嚢胞性奇形腫では、10〜29歳で核出術後の5‐year cumulative recurrence rate after surgery in young women with ovarian MCT was 11.2% in the cystectomy groupという報告があります（Park 2022）。ただ抄録には、再発までの期間の中央値は書かれていません。 
+• 若さそのものも再発のリスクです。The mean age of patients with cyst recurrence was significantly lower than that of patients without recurrence (p = 0.02). 
+• 成熟奇形腫だけの「再発までの期間の中央値」は、今回の検索でははっきりした数字が見つかりませんでした。
